@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transform</title>
+    <style>
+        .box{
+            height: 60px;
+            width: 70px;
+            margin: 20px;
+            border: 1px solid black;
+            border-radius: 6px ;
+            /* transition: all  ease-in-out 1s 0s; */
+            transition-property: all;
+            transition-timing-function: steps(3);
+            transition-duration: 1s;
+             transition-delay: 0s;
+            text-align: center;
+            background-color: rgb(103, 80, 124);
+            position: relative;
+            top: 60px;
+            left: 60px;
+        }
+        .box:hover{
+            transform: (45deg);
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="box">
+       Rotate
+    </div>
+</body>
+</html>
